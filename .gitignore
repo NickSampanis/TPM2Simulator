@@ -1,0 +1,13 @@
+*.obj
+*.o
+*.lib
+*.a
+*.so
+*.dll
+*.exe
+build/
+.vs/
+CMakeFiles/
+*.cmake
+*.user
+.vscode/
