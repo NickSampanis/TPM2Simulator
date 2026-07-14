@@ -1,0 +1,5 @@
+C:\Users\smack\git\tpm2-tss\src\util-io\io.c;C:\Users\smack\git\tpm2-tss\src\tss2-tcti\tss2-tcti-mssim\Debug\x64\io.obj
+C:\Users\smack\git\tpm2-tss\src\util\key-value-parse.c;C:\Users\smack\git\tpm2-tss\src\tss2-tcti\tss2-tcti-mssim\Debug\x64\key-value-parse.obj
+C:\Users\smack\git\tpm2-tss\src\util\log.c;C:\Users\smack\git\tpm2-tss\src\tss2-tcti\tss2-tcti-mssim\Debug\x64\log.obj
+C:\Users\smack\git\tpm2-tss\src\tss2-tcti\tcti-common.c;C:\Users\smack\git\tpm2-tss\src\tss2-tcti\tss2-tcti-mssim\Debug\x64\tcti-common.obj
+C:\Users\smack\git\tpm2-tss\src\tss2-tcti\tcti-mssim.c;C:\Users\smack\git\tpm2-tss\src\tss2-tcti\tss2-tcti-mssim\Debug\x64\tcti-mssim.obj

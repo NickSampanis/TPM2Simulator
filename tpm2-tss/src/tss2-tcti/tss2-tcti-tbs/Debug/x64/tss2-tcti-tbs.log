@@ -1,0 +1,5 @@
+﻿..\util\log.c(249,28): warning : 'getenv' is deprecated: This function or variable may be unsafe. Consider using _dupenv_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [-Wdeprecated-declarations]
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\stdlib.h(1183,20): message : 'getenv' has been explicitly marked deprecated here
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(356,55): message : expanded from macro '_CRT_INSECURE_DEPRECATE'
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(346,47): message : expanded from macro '_CRT_DEPRECATE_TEXT'
+  tss2-tcti-tbs.vcxproj -> C:\Users\smack\git\tpm2-tss\x64\Debug\tss2-tcti-tbs.dll
