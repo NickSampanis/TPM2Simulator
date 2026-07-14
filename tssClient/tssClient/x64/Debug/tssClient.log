@@ -1,0 +1,4 @@
+﻿  tssClient.c
+C:\Users\user\git\Simulator\tssClient\tssClient\tssClient.c(1718,35): warning C4267: '=': conversion from 'size_t' to 'UINT16', possible loss of data
+C:\Users\user\git\Simulator\tssClient\tssClient\tssClient.c(1770,55): warning C4267: '=': conversion from 'size_t' to 'UINT16', possible loss of data
+  tssClient.vcxproj -> C:\Users\user\git\Simulator\tssClient\x64\Debug\tssClient.exe

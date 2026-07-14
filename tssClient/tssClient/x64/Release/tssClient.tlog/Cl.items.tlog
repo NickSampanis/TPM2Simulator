@@ -1,0 +1,7 @@
+C:\Users\smack\git\Simulator\tpm2-tss\src\util\key-value-parse.c;C:\Users\smack\git\Simulator\tssClient\tssClient\x64\Release\key-value-parse.obj
+C:\Users\smack\git\Simulator\tpm2-tss\src\util\log.c;C:\Users\smack\git\Simulator\tssClient\tssClient\x64\Release\log.obj
+C:\Users\smack\git\Simulator\tpm2-tss\test\integration\sys-entity-util.c;C:\Users\smack\git\Simulator\tssClient\tssClient\x64\Release\sys-entity-util.obj
+C:\Users\smack\git\Simulator\tpm2-tss\test\integration\sys-session-util.c;C:\Users\smack\git\Simulator\tssClient\tssClient\x64\Release\sys-session-util.obj
+C:\Users\smack\git\Simulator\tpm2-tss\test\integration\sys-util.c;C:\Users\smack\git\Simulator\tssClient\tssClient\x64\Release\sys-util.obj
+C:\Users\smack\git\Simulator\tpm2-tss\test\integration\test-common.c;C:\Users\smack\git\Simulator\tssClient\tssClient\x64\Release\test-common.obj
+C:\Users\smack\git\Simulator\tssClient\tssClient\tssClient.c;C:\Users\smack\git\Simulator\tssClient\tssClient\x64\Release\tssClient.obj

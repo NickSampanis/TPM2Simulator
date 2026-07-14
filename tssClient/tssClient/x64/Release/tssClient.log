@@ -1,0 +1,19 @@
+﻿  key-value-parse.c
+  log.c
+  sys-entity-util.c
+  sys-session-util.c
+C:\Users\smack\git\Simulator\tpm2-tss\test\integration\sys-session-util.c(553,37): warning C4267: '=': conversion from 'size_t' to 'UINT16', possible loss of data
+  sys-util.c
+  test-common.c
+C:\Users\smack\git\Simulator\tpm2-tss\test\integration\test-common.c(309,11): warning C4101: 'name_conf': unreferenced local variable
+  tssClient.c
+C:\Users\smack\git\Simulator\tssClient\tssClient\tssClient.c(1719,19): warning C4267: '=': conversion from 'size_t' to 'UINT16', possible loss of data
+C:\Users\smack\git\Simulator\tssClient\tssClient\tssClient.c(1771,39): warning C4267: '=': conversion from 'size_t' to 'UINT16', possible loss of data
+C:\Users\smack\git\Simulator\tssClient\tssClient\tssClient.c(2515,27): warning C4244: '=': conversion from 'unsigned long' to 'TPM_SU', possible loss of data
+C:\Users\smack\git\Simulator\tssClient\tssClient\tssClient.c(2517,10): warning C4133: 'function': incompatible types - from 'TPM2_STARTUP_COMMAND *' to 'const uint8_t *'
+     Creating library C:\Users\smack\git\Simulator\tssClient\x64\Release\tssClient.lib and object C:\Users\smack\git\Simulator\tssClient\x64\Release\tssClient.exp
+  Generating code
+  Previous IPDB was built with incompatible compiler, fall back to full compilation.
+  All 31 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  tssClient.vcxproj -> C:\Users\smack\git\Simulator\tssClient\x64\Release\tssClient.dll
