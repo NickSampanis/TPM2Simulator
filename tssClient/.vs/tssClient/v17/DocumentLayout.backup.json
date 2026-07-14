@@ -16,9 +16,6 @@
       "RelativeMoniker": "D:0:0:{6A0FF299-BCCF-4523-B287-6A9A5F624376}|tssClient\\tssClient.vcxproj|solutionrelative:tssClient\\tssClient.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A0FF299-BCCF-4523-B287-6A9A5F624376}|tssClient\\tssClient.vcxproj|C:\\USERS\\SMACK\\GIT\\TPM2-TSS\\INCLUDE\\TSS2\\TSS2_SYS.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\shared\\ws2def.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
@@ -41,6 +38,9 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\smack\\git\\tpm2-tss\\src\\util\\log.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\smack\\git\\tpm2-tss\\include\\tss2\\tss2_sys.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,8 +66,7 @@
               "RelativeToolTip": "..\\tpm2-tss\\src\\util\\log.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-07-14T19:05:01.109Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-14T19:05:01.109Z"
             },
             {
               "$type": "Document",
@@ -84,7 +83,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "tss2_sys.h",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\include\\tss2\\tss2_sys.h",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\include\\tss2\\tss2_sys.h",
@@ -96,7 +95,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "test-common.c",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\test\\integration\\test-common.c",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\test\\integration\\test-common.c",
@@ -108,7 +107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "ws2def.h",
               "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\shared\\ws2def.h",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\shared\\ws2def.h",
@@ -120,7 +119,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 8,
               "Title": "key-value-parse.c",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\src\\util\\key-value-parse.c",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\src\\util\\key-value-parse.c",
@@ -132,7 +131,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "sys-session-util.c",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\test\\integration\\sys-session-util.c",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\test\\integration\\sys-session-util.c",
@@ -144,7 +143,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 10,
               "Title": "sys-util.c",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\test\\integration\\sys-util.c",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\test\\integration\\sys-util.c",
@@ -156,7 +155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 11,
               "Title": "log.c",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\src\\util\\log.c",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\src\\util\\log.c",
@@ -170,18 +169,17 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "session-util.h",
-              "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\test\\integration\\session-util.h",
-              "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\test\\integration\\session-util.h",
-              "ToolTip": "C:\\Users\\smack\\git\\tpm2-tss\\test\\integration\\session-util.h",
-              "RelativeToolTip": "..\\..\\tpm2-tss\\test\\integration\\session-util.h",
+              "DocumentMoniker": "C:\\Users\\smack\\git\\Simulator\\tpm2-tss\\test\\integration\\session-util.h",
+              "RelativeDocumentMoniker": "..\\tpm2-tss\\test\\integration\\session-util.h",
+              "ToolTip": "C:\\Users\\smack\\git\\Simulator\\tpm2-tss\\test\\integration\\session-util.h",
+              "RelativeToolTip": "..\\tpm2-tss\\test\\integration\\session-util.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-07-17T11:40:30.996Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-17T11:40:30.996Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "log.h",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\src\\util\\log.h",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\src\\util\\log.h",
@@ -193,7 +191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "tss2_tcti_mssim.h",
               "DocumentMoniker": "C:\\Users\\smack\\git\\tpm2-tss\\include\\tss2\\tss2_tcti_mssim.h",
               "RelativeDocumentMoniker": "..\\..\\tpm2-tss\\include\\tss2\\tss2_tcti_mssim.h",
@@ -213,8 +211,7 @@
               "RelativeToolTip": "tssClient\\tssClient.c",
               "ViewState": "AgIAACsJAAAAAAAAAAAuwDUJAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-07-15T15:00:55.947Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-15T15:00:55.947Z"
             }
           ]
         }
